@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Student</title>
+</head>
+
+<body>
+
+    <h1>✏️ Edit Student</h1>
+
+    <form method="POST">
+
+        <input type="text"
+               name="name"
+               value="{{ student[1] }}"
+               placeholder="Student Name"
+               required>
+
+        <input type="text"
+               name="course"
+               value="{{ student[2] }}"
+               placeholder="Course"
+               required>
+
+        <input type="number"
+               name="marks"
+               value="{{ student[3] }}"
+               placeholder="Marks"
+               required>
+
+        <input type="number"
+               name="attendance"
+               value="{{ student[4] }}"
+               placeholder="Attendance"
+               required>
+
+        <button type="submit">Update Student</button>
+
+    </form>
+
+    <br>
+
+    <a href="/">← Back to Dashboard</a>
+
+</body>
+</html>

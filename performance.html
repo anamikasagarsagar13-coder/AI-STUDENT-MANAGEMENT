@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Performance Analysis</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 40px;
+        }
+
+        .card {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #222;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            background: #eef2ff;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>🤖 AI Performance Analysis</h1>
+
+    <h2>{{ student[1] }}</h2>
+
+    <p><b>Course:</b> {{ student[2] }}</p>
+    <p><b>Marks:</b> {{ student[3] }}%</p>
+    <p><b>Attendance:</b> {{ student[4] }}%</p>
+
+    <div class="result">
+
+        <h2>{{ performance }}</h2>
+
+        <p>
+            <b>Suggestion:</b><br>
+            {{ suggestion }}
+        </p>
+
+    </div>
+
+    <br>
+
+    <a href="/">← Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>
